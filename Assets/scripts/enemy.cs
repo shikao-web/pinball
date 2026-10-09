@@ -9,7 +9,7 @@ public class enemy : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        if(difficulty_to_destroying >= gameManager.GAME_DIFFICULTY)
+        if(difficulty_to_destroying > gameManager.GAME_DIFFICULTY)
         {
             Destroy(gameObject);
         }
