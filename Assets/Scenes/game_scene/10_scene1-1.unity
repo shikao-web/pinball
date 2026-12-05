@@ -783,7 +783,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d35cedacd1189774daca637687a65213, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  GAME_DIFFICULTY: 0
+  GAME_DIFFICULTY: 100
   enemies:
   - {fileID: 781559264}
   - {fileID: 1148536821}
